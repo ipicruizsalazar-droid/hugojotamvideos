@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patron</title>
+    <link rel="stylesheet" href="style1.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"></a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">inicio</a>
+          </li>
+          
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+
+    <div class="botones">
+            <button onclick="cambiarVideo('30sg.mp4', '30sg')">
+                video 1
+            </button>
+            <button onclick="cambiarVideo('videooscar.mp4', 'oscar')">
+                video 2
+            </button>
+            <button onclick="cambiarVideo('nombre video', 'nombre')">
+                video 3
+            </button>
+    <script>
+        function cambiarVideo(archivo, nombre){
+            let video = document.getElementById("reproductor");
+            video.src = archivo;
+            video.play();
+
+            document.getElementById("titulo").textContent = nombre;
+        }
+    </script>
+    <!-- ENCABEZADO -->
+     <header>
+        <h1>ejecutivo 1</h1>
+        <p>ingles puro</p>
+        <nav>
+            
+            <a onclick="cambiarVideo('videooscar', 'oscar')"></a>
+            <a onclick="cambiarVideo('30sg.mp4', '30sg')"></a>
+        </nav>
+     </header>
+
+     <!-- AQUI COMIENZAN LAS IMAGENES -->
+      <!-- SECCIÓN PATRONES -->
+       <video id="reproductor" controls>
+            <!-- con source y src coloca el link del video a reproducir -->
+            <source src="nombre video" type="video">
+        </video>
+
+        <h2 id="titulo">nombre video</h2>
+    <!-- PIE DE PAGINA -->
+     <footer>
+        <p>pagina creada por hugo jotam</p>
+        <p>instituto profecional decomputacion</p>
+     </footer>
+</body>
+</html>
